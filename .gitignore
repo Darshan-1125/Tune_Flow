@@ -21,16 +21,16 @@ server/dist/
 # ==========================
 # Uploaded Media
 # ==========================
-server/uploads/*.mp3
-server/uploads/*.wav
-server/uploads/*.ogg
-server/uploads/*.flac
-server/uploads/*.m4a
+# server/uploads/*.mp3
+# server/uploads/*.wav
+# server/uploads/*.ogg
+# server/uploads/*.flac
+# server/uploads/*.m4a
 
-server/uploads/covers/*.jpg
-server/uploads/covers/*.jpeg
-server/uploads/covers/*.png
-server/uploads/covers/*.webp
+# server/uploads/covers/*.jpg
+# server/uploads/covers/*.jpeg
+# server/uploads/covers/*.png
+# server/uploads/covers/*.webp
 
 # Keep the folders in Git
 !server/uploads/.gitkeep
